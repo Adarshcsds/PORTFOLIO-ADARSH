@@ -1,0 +1,127 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap");
+
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+    font-family:"Poppins",sans-serif;
+
+}
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+body{
+
+    overflow-x:hidden;
+
+    background:#020617;
+
+}
+
+a{
+
+    text-decoration:none;
+
+    color:inherit;
+
+}
+
+button{
+
+    font-family:inherit;
+
+    cursor:pointer;
+
+}
+
+img{
+
+    max-width:100%;
+
+    display:block;
+
+}
+
+.dark-theme{
+
+    background:#020617;
+
+    color:#ffffff;
+
+    min-height:100vh;
+
+    transition:.35s;
+
+}
+
+.light-theme{
+
+    background:#f8fafc;
+
+    color:#111827;
+
+    min-height:100vh;
+
+    transition:.35s;
+
+}
+
+.dark-theme section{
+
+    background:#020617;
+
+    color:white;
+
+}
+
+.light-theme section{
+
+    background:#f8fafc;
+
+    color:#111827;
+
+}
+
+::selection{
+
+    background:#2563eb;
+
+    color:white;
+
+}
+
+/* Smooth Scrollbar */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#0f172a;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#2563eb;
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#3b82f6;
+
+}
